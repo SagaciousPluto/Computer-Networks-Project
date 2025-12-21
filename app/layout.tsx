@@ -27,7 +27,6 @@ export default function RootLayout({
             appearance={{
           layout: {
             socialButtonsVariant: "iconButton",
-            logoImageUrl: "/icons/streamsync-logo.svg",
           },
           variables: {
             colorText: "#fff",
